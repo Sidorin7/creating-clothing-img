@@ -1,0 +1,45 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Wardrobe WebApp</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <main class="container">
+    <header>
+      <h1>Wardrobe Composer</h1>
+      <p>Upload your clothing items, manage them, and generate fresh outfits.</p>
+    </header>
+
+    <section class="upload-panel">
+      <div id="drop-zone">
+        <p>Drag & drop clothing photos or click to browse</p>
+        <input type="file" id="file-input" accept="image/*" multiple />
+      </div>
+      <div id="manual-user">
+        <label for="userIdInput">User ID (fallback outside Telegram)</label>
+        <input type="text" id="userIdInput" placeholder="Optional" />
+      </div>
+    </section>
+
+    <section class="clothes-panel">
+      <div class="panel-header">
+        <h2>Your wardrobe</h2>
+        <button id="refresh-btn">Refresh</button>
+      </div>
+      <ul id="clothes-list"></ul>
+      <button id="generate-btn" class="primary">Generate outfits</button>
+    </section>
+
+    <section class="outfits-panel">
+      <div class="panel-header">
+        <h2>Generated outfits</h2>
+      </div>
+      <div id="outfits-grid"></div>
+    </section>
+  </main>
+  <script src="./script.js" type="module"></script>
+</body>
+</html>

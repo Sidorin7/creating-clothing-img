@@ -1,0 +1,140 @@
+﻿:root {
+  font-family: "Inter", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  color: #0f172a;
+  background-color: #f8fafc;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 2rem 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+header h1 {
+  margin-bottom: 0.5rem;
+}
+
+.upload-panel,
+.clothes-panel,
+.outfits-panel {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 1.5rem;
+  box-shadow: 0 20px 40px rgba(15, 23, 42, 0.08);
+}
+
+#drop-zone {
+  border: 2px dashed #94a3b8;
+  border-radius: 16px;
+  padding: 2rem;
+  text-align: center;
+  cursor: pointer;
+  transition: border 0.2s ease, background 0.2s ease;
+}
+
+#drop-zone.drag-over {
+  border-color: #2563eb;
+  background: #e0edff;
+}
+
+#file-input {
+  display: none;
+}
+
+#manual-user {
+  margin-top: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+#manual-user input {
+  padding: 0.75rem;
+  border-radius: 12px;
+  border: 1px solid #cbd5f5;
+}
+
+.panel-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 1rem;
+}
+
+button {
+  border: none;
+  border-radius: 999px;
+  padding: 0.75rem 1.5rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+button.primary {
+  width: 100%;
+  background: #2563eb;
+  color: #ffffff;
+  margin-top: 1rem;
+}
+
+#clothes-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+#clothes-list li {
+  background: #f1f5f9;
+  border-radius: 12px;
+  padding: 0.75rem;
+}
+
+#clothes-list label {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+#clothes-list img {
+  width: 60px;
+  height: 60px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+.outfit-card {
+  background: #0f172a;
+  color: #ffffff;
+  border-radius: 16px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.outfit-card img {
+  width: 100%;
+  display: block;
+}
+
+.outfit-card .meta {
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+#outfits-grid {
+  display: grid;
+  gap: 1.5rem;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+}
